@@ -34,5 +34,7 @@ You need to install py-zabbix (pip install py-zabbix)
   
   You need to configure template, items and triggers into zabbix interface.
   
-  [ans4zab](https://github.com/coxifred/ans4zab/blob/master/zabbix_ansible/zabbix_item.jpg?raw=true)
-      
+  [image]:  "logo"
+ 
+    
+[logo]: https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png "Logo Title Text 2"
